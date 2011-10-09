@@ -1,8 +1,10 @@
 # Collection of Microarray Data Sets
 
-I have included several data sets here so far. For each data set, I have included a small set of scripts in the main project folder that automatically download, clean, and save the data set if necessary. The filename scheme of the scripts each begin with numbers that indicate the order in which the files should be sourced.
+This project is a collection of scripts to download, process, and load microarray data sets. Most of them are small sample, high-dimensional data sets (i.e. the small n, large p problem). Additionally, most of the data sets presented here have been widely studied in the genetics/microarray, bioinformatics, statistics, and computer science literatures.
 
-The data sets so far are:
+For each data set, I have included a small set of scripts in the main project folder that automatically download, clean, and save the data set if necessary. The filename scheme of the scripts each begin with numbers that indicate the order in which the files should be sourced.
+
+The data sets that I have collected are:
 
 * Chiaretti et al. (2004)
 * Golub et al. (1999)
