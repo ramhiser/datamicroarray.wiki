@@ -6,6 +6,10 @@ The data consist of the gene expression profiles measured from Affymetrix human 
 
 The ALL data have been studied in numerous journal articles and online resources.
 
+## Data Source
+
+We have collected the ALL data from the [ALL package on Bioconductor](http://www.bioconductor.org/packages/release/data/experiment/html/ALL.html).
+
 ## Reference
 
 Sabina Chiaretti, Xiaochun Li, Robert Gentleman, Antonella Vitale, Marco Vignetti, Franco Mandelli, Jerome Ritz, and Robin Foa 'Gene expression profile of adult T-cell acute lymphocytic leukemia identifies distinct subsets of patients with different response to therapy and survival. _Blood_, 1 April 2004, Vol. 103, No. 7.
