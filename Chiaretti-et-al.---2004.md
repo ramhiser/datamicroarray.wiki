@@ -2,7 +2,10 @@
 
 ## Description
 
-**TODO**
+The data consist of the gene expression profiles measured from Affymetrix human 95Av2 arrays for 128 individuals with ALL  The data have been normalized using
+     rma and it is the jointly normalized data that are available
+     here.
+. As in [45], we restrict the data set to the n1 = 42 observations labeled NEG and the n2 = 37 observations labeled BCR/ABL.
 
 ## Reference
 
@@ -12,7 +15,7 @@ Sabina Chiaretti, Xiaochun Li, Robert Gentleman, Antonella Vitale, Marco Vignett
 
 ## Preprocessing Performed
 
-**TODO**
+The robust multichip average (RMA) normalization method has been applied to all 12,625 gene expression levels.
 
 ## Statistical Analyses using this Data Set
 
