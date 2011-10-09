@@ -2,10 +2,9 @@
 
 ## Description
 
-The data consist of the gene expression profiles measured from Affymetrix human 95Av2 arrays for 128 individuals with ALL  The data have been normalized using
-     rma and it is the jointly normalized data that are available
-     here.
-. As in [45], we restrict the data set to the n1 = 42 observations labeled NEG and the n2 = 37 observations labeled BCR/ABL.
+The data consist of the gene expression profiles measured from Affymetrix human 95Av2 arrays for 128 individuals with ALL. The [ALL package on Bioconductor](http://www.bioconductor.org/packages/release/data/experiment/html/ALL.html) contains the entire data set with a variety of covariates for each individual. We are primarily interested in the gene expression profiles and the assigned molecular biology of the cancer (mainly for those with B-cell ALL), BCR\/ABL, ALL\/AF4, and E2APBX etc. for machine learning studies including classification and clustering.
+
+The ALL data have been studied in numerous journal articles and online resources.
 
 ## Reference
 
