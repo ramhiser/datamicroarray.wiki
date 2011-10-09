@@ -6,6 +6,6 @@ For each data set, I have included a small set of scripts in the main project fo
 
 The data sets that I have collected are:
 
-* Chiaretti et al. (2004)
+* [Chiaretti et al. (2004)](https://github.com/ramey/data-microarray/wiki/Chiaretti-et-al.-(2004))
 * Golub et al. (1999)
 * 
