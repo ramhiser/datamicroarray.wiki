@@ -2,9 +2,11 @@
 
 ## Description
 
+Bone marrow samples obtained from acute leukemia pa- tients at the time of diagnosis: 11 acute myeloid leukemia (AML) samples; 8 T-lineage acute lymphoblastic leukemia (ALL) samples; and 19 B-lineage ALL samples.
+
 The data consist of the gene expression profiles measured from Affymetrix human 95Av2 arrays for 128 individuals with ALL. The [ALL package on Bioconductor](http://www.bioconductor.org/packages/release/data/experiment/html/ALL.html) contains the entire data set with a variety of covariates for each individual. We are primarily interested in the gene expression profiles and the assigned molecular biology of the cancer (mainly for those with B-cell ALL), BCR\/ABL, ALL\/AF4, and E2APBX etc. for machine learning studies including classification and clustering.
 
-The ALL data have been studied in numerous journal articles and online resources.
+The Golub data set is possibly the most widely studied and cited microarray data set.
 
 ## Data Source and Preprocessing
 
