@@ -11,3 +11,7 @@ The data sets that I have collected are: (**More coming soon**)
 * [Chiaretti et al. (2004) - Acute Lymphoblastic Leukemia (ALL)](https://github.com/ramey/data-microarray/wiki/Chiaretti-2004)
 * [Golub et al. (1999) - Leukemia](https://github.com/ramey/data-microarray/wiki/Golub-1999)
 * [Khan et al. (2001) - SRBCT](https://github.com/ramey/data-microarray/wiki/Khan-2001)
+* Cho et al. (1998) - Yeast Cell Cycle
+* Bhattacharjee et al. (2001) - Lung Cancer
+* Wen et al. (1998) - Rat CNS
+* Yeoh et al. (2002) - St. Jude Leukemia
