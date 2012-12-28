@@ -10,9 +10,7 @@ The Golub data set is possibly the most widely studied and cited microarray data
 
 | Sample Size | Number of Features | Number of Classes |
 |:-----------:|:------------------:|:-----------------:|
-| 72 | 7129 | 2/3 | 
-
-
+| 72 | 7129 | 2 or 3 | 
 
 # Data Source and Preprocessing
 
