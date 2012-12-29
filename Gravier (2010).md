@@ -18,7 +18,7 @@ The 2905 gene expression levels have been normalized with a log2 transformation.
 
 ```
 @article{Gravier:2010bz,
-author = {{Gravier, El{\'e}onore} and Pierron, Ga{\"e}lle and Vincent-Salomon, Anne and gruel, Nad{\`e}ge and Raynal, Virginie and Savignoni, Alexia and De Rycke, Yann and Pierga, Jean-Yves and Lucchesi, Carlo and Reyal, Fabien and Fourquet, Alain and Roman-Roman, Sergio and Radvanyi, Fran{\c c}ois and Sastre-Garau, Xavier and Asselain, Bernard and Delattre, Olivier},
+author = {{Gravier, Eleonore} and Pierron, Gaelle and Vincent-Salomon, Anne and gruel, Nadege and Raynal, Virginie and Savignoni, Alexia and De Rycke, Yann and Pierga, Jean-Yves and Lucchesi, Carlo and Reyal, Fabien and Fourquet, Alain and Roman-Roman, Sergio and Radvanyi, Francois and Sastre-Garau, Xavier and Asselain, Bernard and Delattre, Olivier},
 title = {{A prognostic DNA signature for T1T2 node-negative breast cancer patients.}},
 journal = {Genes, Chromosomes and Cancer},
 year = {2010},
