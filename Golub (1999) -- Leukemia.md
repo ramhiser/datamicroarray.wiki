@@ -1,7 +1,3 @@
-| Sample Size | Number of Features | Number of Classes |
-|:-----------:|:------------------:|:-----------------:|
-| 72 | 7129 | 2 or 3 | 
-
 # Description
 
 The Golub et al. (1999) data consist of 47 patients with acute lymphoblastic leukemia (ALL) and 25 patients with acute myeloid leukemia (AML). Each of the 72 patients had bone marrow samples obtained at the time of diagnosis. Furthermore, the observations have been assayed with Affymetrix Hgu6800 chips, resulting in 7129 gene expressions (Affymetrix probes).
@@ -9,6 +5,10 @@ The Golub et al. (1999) data consist of 47 patients with acute lymphoblastic leu
 As discussed in the Bioconductor manual, "ALL arises from two different types of lymphocytes (T-cell and B-cell)", so we may wish to consider the data in terms of three classes: AML, ALL-T, and ALL-B. We provide the option to consider the data as two or three classes. Also, the Golub data set is often seen in two forms. In one case, the data are partitioned into a training and a test data set: we provide these as `golub_train` and `golub_test`, respectively. In the other case, the training and the test data sets are combined into one data set: we have named this `golub`.
 
 The Golub data set is possibly the most widely studied and cited microarray data set.
+
+| Sample Size | Number of Features | Number of Classes |
+|:-----------:|:------------------:|:-----------------:|
+| 72 | 7129 | 2 or 3 | 
 
 # Data Source and Preprocessing
 
