@@ -6,9 +6,9 @@ As discussed in the Bioconductor manual, "ALL arises from two different types of
 
 The Golub data set is possibly the most widely studied and cited microarray data set.
 
-| Sample Size | Number of Features | Number of Classes |
-|:-----------:|:------------------:|:-----------------:|
-| 72 | 7129 | 2 or 3 | 
+| Sample Size | Number of Features | Number of Classes | Disease |
+|:-----------:|:------------------:|:-----------------:|:-------:|
+| 72 | 7129 | 2 or 3 | Leukemia |
 
 # Data Source and Preprocessing
 
