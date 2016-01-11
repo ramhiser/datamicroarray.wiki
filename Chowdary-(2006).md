@@ -31,8 +31,3 @@ pages = {31--39},
 month = feb
 }
 ```
-
-# Miscellaneous
-
-TODO
-
