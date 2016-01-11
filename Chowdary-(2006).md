@@ -13,10 +13,6 @@ study was to determine whether the disease state could be identified using
 |:-----------:|:------------------:|:-----------------:|:-------:|
 | 104 | 22,283 | 2 | Breast Cancer |
 
-# Data Source and Preprocessing
-
-TODO
-
 # Reference
 
 [Link to Original Paper](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1867564/)
